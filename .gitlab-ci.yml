@@ -132,6 +132,17 @@ before_script:
             echo "      client-cert: /etc/ssl/CAS/server.crt"
             echo "      server-cert: /cache-certificate/server.crt"
           fi
+          echo "remote-execution:"
+          echo "  execution-service:"
+          echo "    url: https://${BST_CACHE_SERVER_ADDRESS}:11003"
+          echo "    auth:"
+          echo "      client-key: /etc/ssl/CAS/server.key"
+          echo "      client-cert: /etc/ssl/CAS/server.crt"
+          echo "  storage-service:"
+          echo "    url: https://${BST_CACHE_SERVER_ADDRESS}:11002"
+          echo "    auth:"
+          echo "      client-key: /etc/ssl/CAS/server.key"
+          echo "      client-cert: /etc/ssl/CAS/server.crt"
         fi
       } >> ~/.config/buildstream.conf
     fi
