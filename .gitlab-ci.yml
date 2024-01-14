@@ -98,12 +98,6 @@ before_script:
 
           echo "artifacts:"
           echo "  override-project-caches: true"
-          echo "  servers:"
-          echo "  - url: https://${BST_CACHE_SERVER_ADDRESS}:11002"
-          echo "    push: ${CACHE_PUSH}"
-          echo "    auth:"
-          echo "      client-key: /etc/ssl/CAS/server.key"
-          echo "      client-cert: /etc/ssl/CAS/server.crt"
           echo "source-caches:"
           echo "  override-project-caches: true"
           echo "  servers:"
