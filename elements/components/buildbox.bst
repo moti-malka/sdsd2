@@ -1,5 +1,8 @@
 kind: cmake
 
+(@):
+- elements/include/buildbox.yml
+
 build-depends:
 - public-stacks/buildsystem-cmake.bst
 - components/git-minimal.bst
@@ -21,16 +24,9 @@ variables:
     -DCASD=ON
     -DCASD_BUILD_BENCHMARK=OFF
     -DFUSE=ON
-    -DRECC=ON
     -DRUN_BUBBLEWRAP=ON
     -DWORKER=ON
     -DTREXE=ON
     -DRUN_HOSTTOOLS=ON
     -DCMAKE_DISABLE_PRECOMPILE_HEADERS=ON
     -DOCI=OFF
-
-sources:
-- kind: git_repo
-  url: gitlab:BuildGrid/buildbox/buildbox.git
-  track: '*.*.*'
-  ref: 1.3.42-0-gdb014b6f72ecf7866bf9aeb3d2817fed854022ff

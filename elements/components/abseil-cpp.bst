@@ -1,7 +1,12 @@
 kind: cmake
 
 build-depends:
-- public-stacks/buildsystem-cmake.bst
+- components/cmake-stage1.bst
+- components/gcc.bst
+- components/gettext.bst
+- components/ninja.bst
+- components/pkg-config.bst
+- components/stripper.bst
 
 depends:
 - public-stacks/runtime-minimal.bst
