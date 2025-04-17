@@ -1,7 +1,7 @@
 kind: manual
 
-depends:
-- components/python3.bst
+build-depends:
+- components/python3-minimal.bst
 
 config:
   install-commands:
