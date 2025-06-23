@@ -4,7 +4,7 @@ kind: cmake
 - elements/include/grpc-source.yml
 
 build-depends:
-- components/cmake-stage1.bst
+- components/_private/cmake-stage1.bst
 - components/gcc.bst
 - components/gettext.bst
 - components/ninja.bst

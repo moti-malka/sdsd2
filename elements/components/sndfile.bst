@@ -1,8 +1,11 @@
 kind: cmake
 
+(@):
+- include/_private/cmake-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-cmake.bst
-- components/python3-minimal.bst
+  (>):
+  - components/python3-minimal.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

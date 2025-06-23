@@ -7,17 +7,17 @@ description: |
 
 (@):
 - elements/include/mesa-sdk.yml
+- include/_private/meson-recc.yml
 
 build-depends:
-- public-stacks/buildsystem-meson.bst
-  # It just needs one header from extension at build time to get a PCI ID.
-- extensions/mesa/libdrm.bst
-- components/python3.bst
-- components/python3-mako.bst
-- components/python3-packaging.bst
-- components/python3-pyyaml.bst
-- components/bison.bst
-- components/flex.bst
+  (>):
+  - components/bison.bst
+  - components/flex.bst
+  - components/python3-mako.bst
+  - components/python3-packaging.bst
+  - components/python3-pyyaml.bst
+  - components/python3.bst
+  - extensions/mesa/libdrm.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

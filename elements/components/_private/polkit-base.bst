@@ -1,12 +1,15 @@
 kind: meson
 
+(@):
+- include/_private/meson-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-meson.bst
-- components/gtk-doc.bst
-- components/perl-xml-parser.bst
-- components/gobject-introspection.bst
-- components/strace.bst
-- components/systemd.bst
+  (>):
+  - components/gobject-introspection.bst
+  - components/gtk-doc.bst
+  - components/perl-xml-parser.bst
+  - components/strace.bst
+  - components/systemd.bst
 
 depends:
 - components/glib.bst

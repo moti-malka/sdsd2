@@ -2,18 +2,20 @@ kind: meson
 
 (@):
 - elements/include/systemd.yml
+- include/_private/meson-recc.yml
 
 build-depends:
-- public-stacks/buildsystem-meson.bst
-- bootstrap/diffutils.bst
-- bootstrap/gawk.bst
-- bootstrap/grep.bst
-- bootstrap/sed.bst
-- components/docbook-xsl.bst
-- components/gperf.bst
-- components/libxslt.bst
-- components/m4.bst
-- components/python3-jinja2.bst
+  (>):
+  - bootstrap/diffutils.bst
+  - bootstrap/gawk.bst
+  - bootstrap/grep.bst
+  - bootstrap/sed.bst
+  - components/docbook-xsl.bst
+  - components/gdb.bst
+  - components/gperf.bst
+  - components/libxslt.bst
+  - components/m4.bst
+  - components/python3-jinja2.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

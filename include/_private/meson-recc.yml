@@ -1,0 +1,14 @@
+(@): include/_private/recc.yml
+
+build-depends:
+- public-stacks/buildsystem-meson.bst
+- components/recc.bst
+- filename: components/gcc.bst
+  config:
+    digest-environment: RECC_REMOTE_PLATFORM_chrootRootDigest
+
+environment:
+  CC: recc cc
+  CXX: recc c++
+  # meson uses thin libraries by default
+  RECC_LINK: ''

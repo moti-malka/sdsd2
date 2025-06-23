@@ -2,12 +2,13 @@ kind: meson
 
 (@):
 - elements/extensions/include/app.yml
+- include/_private/meson-recc.yml
 
 build-depends:
-- public-stacks/buildsystem-meson.bst
-- public-stacks/buildsystem-autotools.bst
-- components/mesa-headers.bst
-- components/wayland-protocols.bst
+  (>):
+  - components/mesa-headers.bst
+  - components/wayland-protocols.bst
+  - public-stacks/buildsystem-autotools.bst
 
 depends:
 - components/libdrm.bst

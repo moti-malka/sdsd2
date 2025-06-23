@@ -1,9 +1,12 @@
 kind: cmake
 
+(@):
+- include/_private/cmake-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-cmake.bst
-- components/libxslt.bst
-- components/docbook-xsl.bst
+  (>):
+  - components/docbook-xsl.bst
+  - components/libxslt.bst
 
 depends:
 - components/gnutls.bst

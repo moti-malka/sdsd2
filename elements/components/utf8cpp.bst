@@ -1,8 +1,7 @@
 kind: cmake
 
-build-depends:
-- public-stacks/buildsystem-cmake.bst
-
+(@):
+- include/_private/cmake-recc.yml
 variables:
   cmake-local: >-
     -DUTF8_TESTS=OFF

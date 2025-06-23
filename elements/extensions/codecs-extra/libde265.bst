@@ -1,10 +1,8 @@
 kind: cmake
 
 (@):
+- include/_private/cmake-recc.yml
 - elements/extensions/codecs-extra/config.yml
-
-build-depends:
-- public-stacks/buildsystem-cmake.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

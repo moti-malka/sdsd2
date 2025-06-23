@@ -1,8 +1,11 @@
 kind: meson
 
+(@):
+- include/_private/meson-recc.yml
+
 build-depends:
-- components/doxygen.bst
-- public-stacks/buildsystem-meson.bst
+  (>):
+  - components/doxygen.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

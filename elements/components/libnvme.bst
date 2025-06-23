@@ -1,8 +1,11 @@
 kind: meson
 
+(@):
+- include/_private/meson-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-meson.bst
-- components/swig.bst
+  (>):
+  - components/swig.bst
 
 depends:
 - components/json-c.bst

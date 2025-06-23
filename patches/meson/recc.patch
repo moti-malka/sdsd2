@@ -1,0 +1,13 @@
+diff --git a/mesonbuild/compilers/detect.py b/mesonbuild/compilers/detect.py
+index a695bc2..95b0c62 100644
+--- a/mesonbuild/compilers/detect.py
++++ b/mesonbuild/compilers/detect.py
+@@ -1097,7 +1097,7 @@ def detect_rust_compiler(env: 'Environment', for_machine: MachineChoice) -> Rust
+                     extra_args['machine'] = cc.linker.machine
+                 else:
+                     exelist = cc.linker.exelist + cc.linker.get_always_args()
+-                    if os.path.basename(exelist[0]) in {'ccache', 'sccache'}:
++                    if os.path.basename(exelist[0]) in {'ccache', 'sccache', 'recc'}:
+                         del exelist[0]
+                     c = exelist.pop(0)
+                     compiler.extend(cls.use_linker_args(c, ''))

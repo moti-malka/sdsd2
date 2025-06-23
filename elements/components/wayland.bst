@@ -2,10 +2,11 @@ kind: meson
 
 (@):
 - elements/include/cursorpath.yml
+- include/_private/meson-recc.yml
 
 build-depends:
-- public-stacks/buildsystem-meson.bst
-- bootstrap/sed.bst
+  (>):
+  - bootstrap/sed.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

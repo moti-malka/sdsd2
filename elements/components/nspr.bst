@@ -1,7 +1,7 @@
 kind: autotools
 
-build-depends:
-- public-stacks/buildsystem-autotools.bst
+(@):
+- include/_private/autotools-recc.yml
 
 (?):
 - target_arch == "loongarch64":

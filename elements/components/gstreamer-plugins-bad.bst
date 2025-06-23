@@ -2,6 +2,7 @@ kind: meson
 
 (@):
 - elements/include/gstreamer-source.yml
+- include/_private/meson-recc.yml
 
 depends:
 - public-stacks/runtime-minimal.bst
@@ -31,11 +32,11 @@ depends:
 - components/xorg-lib-x11.bst
 
 build-depends:
-- public-stacks/buildsystem-meson.bst
-- components/gobject-introspection.bst
-- components/wayland-protocols.bst
-- components/shaderc.bst
-- components/vulkan-headers.bst
+  (>):
+  - components/gobject-introspection.bst
+  - components/shaderc.bst
+  - components/vulkan-headers.bst
+  - components/wayland-protocols.bst
 
 variables:
   command-subdir: subprojects/gst-plugins-bad

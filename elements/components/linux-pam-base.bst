@@ -1,13 +1,16 @@
 kind: meson
 
+(@):
+- include/_private/meson-recc.yml
+
+build-depends:
+  (>):
+  - components/flex.bst
+
 depends:
 - components/audit.bst
 - components/libeconf.bst
 - public-stacks/runtime-minimal.bst
-
-build-depends:
-- public-stacks/buildsystem-meson.bst
-- components/flex.bst
 
 variables:
   meson-local: >-

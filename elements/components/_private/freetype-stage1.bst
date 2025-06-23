@@ -2,9 +2,7 @@ kind: meson
 
 (@):
 - elements/include/freetype.yml
-
-build-depends:
-- public-stacks/buildsystem-meson.bst
+- include/_private/meson-recc.yml
 
 depends:
 - public-stacks/runtime-minimal.bst

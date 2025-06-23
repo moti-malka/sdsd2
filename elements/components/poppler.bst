@@ -1,9 +1,12 @@
 kind: cmake
 
+(@):
+- include/_private/cmake-recc.yml
+
 build-depends:
-- components/gobject-introspection.bst
-- components/gtk-doc.bst
-- public-stacks/buildsystem-cmake.bst
+  (>):
+  - components/gobject-introspection.bst
+  - components/gtk-doc.bst
 
 depends:
 - components/cairo.bst
@@ -22,6 +25,9 @@ variables:
     -DENABLE_QT5=OFF
     -DENABLE_QT6=OFF
     -DENABLE_BOOST=OFF
+
+environment:
+  RECC_LINK: ''
 
 public:
   bst:

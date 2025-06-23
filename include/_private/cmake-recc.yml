@@ -1,0 +1,19 @@
+(@): include/_private/recc.yml
+
+build-depends:
+- public-stacks/buildsystem-cmake.bst
+- components/recc.bst
+- filename: components/gcc.bst
+  config:
+    digest-environment: RECC_REMOTE_PLATFORM_chrootRootDigest
+
+environment:
+  CMAKE_C_COMPILER_LAUNCHER: recc
+  CMAKE_C_LINKER_LAUNCHER: recc
+  CMAKE_CXX_COMPILER_LAUNCHER: recc
+  CMAKE_CXX_LINKER_LAUNCHER: recc
+
+config:
+  # Don't use remote execution when configuring
+  configure-commands:
+  - RECC_PASSTHROUGH=1 %{cmake}

@@ -1,18 +1,21 @@
 kind: meson
 
+(@):
+- include/_private/meson-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-meson.bst
-- components/asciidoctor.bst
-- components/bash-completion.bst
-- components/bison.bst
-- components/flex.bst
-- components/gawk.bst
-- components/git-minimal.bst
-- components/libcap-ng.bst
-- components/libeconf.bst
-- components/perl-yaml-tiny.bst
-- components/po4a.bst
-- components/sed.bst
+  (>):
+  - components/asciidoctor.bst
+  - components/bash-completion.bst
+  - components/bison.bst
+  - components/flex.bst
+  - components/gawk.bst
+  - components/git-minimal.bst
+  - components/libcap-ng.bst
+  - components/libeconf.bst
+  - components/perl-yaml-tiny.bst
+  - components/po4a.bst
+  - components/sed.bst
 
 depends:
 - components/file.bst

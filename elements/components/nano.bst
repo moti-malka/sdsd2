@@ -1,10 +1,13 @@
 kind: autotools
 description: GNU nano
 
+(@):
+- include/_private/autotools-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-autotools.bst
-- components/groff.bst
-- components/texinfo.bst
+  (>):
+  - components/groff.bst
+  - components/texinfo.bst
 
 depends:
 - components/file.bst

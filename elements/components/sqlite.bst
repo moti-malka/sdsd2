@@ -1,7 +1,11 @@
 kind: autotools
 
+(@):
+- include/_private/autotools-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-make.bst
+  (>):
+  - public-stacks/buildsystem-make.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

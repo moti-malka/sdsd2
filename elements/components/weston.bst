@@ -1,10 +1,13 @@
 kind: meson
 
+(@):
+- include/_private/meson-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-meson.bst
-- components/wayland-protocols.bst
-- extensions/mesa/libdrm.bst
-- components/xcb-util-cursor.bst
+  (>):
+  - components/wayland-protocols.bst
+  - components/xcb-util-cursor.bst
+  - extensions/mesa/libdrm.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

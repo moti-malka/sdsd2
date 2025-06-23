@@ -1,10 +1,13 @@
 kind: meson
 
+(@):
+- include/_private/meson-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-meson.bst
-- bootstrap/gawk.bst
-- components/asciidoc.bst
-- components/xmlto.bst
+  (>):
+  - bootstrap/gawk.bst
+  - components/asciidoc.bst
+  - components/xmlto.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

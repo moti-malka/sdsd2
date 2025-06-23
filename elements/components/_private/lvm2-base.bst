@@ -2,9 +2,7 @@ kind: autotools
 
 (@):
 - elements/include/lvm2-source.yml
-
-build-depends:
-- public-stacks/buildsystem-autotools.bst
+- include/_private/autotools-recc.yml
 
 depends:
 - components/libaio.bst

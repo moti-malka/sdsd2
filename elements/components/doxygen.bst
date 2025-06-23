@@ -1,15 +1,21 @@
 kind: cmake
 
+(@):
+- include/_private/cmake-recc.yml
+
 build-depends:
-- components/bison.bst
 - components/_private/cmake-vendored.bst
+- components/bison.bst
 - components/flex.bst
-- components/gcc.bst
 - components/gettext.bst
 - components/ninja.bst
 - components/pkg-config.bst
 - components/python3.bst
+- components/recc.bst
 - components/stripper.bst
+- filename: components/gcc.bst
+  config:
+    digest-environment: RECC_REMOTE_PLATFORM_chrootRootDigest
 
 depends:
 - public-stacks/runtime-minimal.bst

@@ -1,8 +1,11 @@
 kind: autotools
 
+(@):
+- include/_private/autotools-recc.yml
+
 build-depends:
-- components/xorg-util-macros.bst
-- public-stacks/buildsystem-autotools.bst
+  (>):
+  - components/xorg-util-macros.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

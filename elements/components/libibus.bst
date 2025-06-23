@@ -1,13 +1,16 @@
 kind: autotools
 
+(@):
+- include/_private/autotools-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-autotools.bst
-- components/gobject-introspection.bst
-- components/gtk-doc.bst
-- components/iso-codes.bst
-- components/systemd.bst
-- components/vala.bst
-- components/wayland-protocols.bst
+  (>):
+  - components/gobject-introspection.bst
+  - components/gtk-doc.bst
+  - components/iso-codes.bst
+  - components/systemd.bst
+  - components/vala.bst
+  - components/wayland-protocols.bst
 
 depends:
 - components/gtk3.bst

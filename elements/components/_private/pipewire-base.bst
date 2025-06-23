@@ -4,32 +4,35 @@ kind: meson
 #  - components/pipewire.bst
 #  - components/pipewire-daemon.bst
 
+(@):
+- include/_private/meson-recc.yml
+
 build-depends:
-- bootstrap/grep.bst
-- components/alsa-lib.bst
-- components/avahi.bst
-- components/avahi-libs.bst
-- components/bluez.bst
-- components/bluez-libs.bst
-- components/dbus.bst
-- components/gstreamer-plugins-base.bst
-- components/gtk-doc.bst
-- components/libcamera.bst
-- components/libusb.bst
-- components/liblc3.bst
-- components/libpulse.bst
-- components/libmysofa.bst
-- components/patchelf.bst
-- components/python3-docutils.bst
-- components/rtkit.bst
-- components/sbc.bst
-- components/systemd-libs.bst
-- components/systemd.bst
-- components/vulkan-headers.bst
-- components/doxygen.bst
-- components/webrtc-audio-processing.bst
-- public-stacks/buildsystem-meson.bst
-- components/libebur128.bst
+  (>):
+  - bootstrap/grep.bst
+  - components/alsa-lib.bst
+  - components/avahi.bst
+  - components/avahi-libs.bst
+  - components/bluez.bst
+  - components/bluez-libs.bst
+  - components/dbus.bst
+  - components/gstreamer-plugins-base.bst
+  - components/gtk-doc.bst
+  - components/libcamera.bst
+  - components/libusb.bst
+  - components/liblc3.bst
+  - components/libpulse.bst
+  - components/libmysofa.bst
+  - components/patchelf.bst
+  - components/python3-docutils.bst
+  - components/rtkit.bst
+  - components/sbc.bst
+  - components/systemd-libs.bst
+  - components/systemd.bst
+  - components/vulkan-headers.bst
+  - components/doxygen.bst
+  - components/webrtc-audio-processing.bst
+  - components/libebur128.bst
 
 variables:
   meson-local: >-

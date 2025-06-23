@@ -1,11 +1,14 @@
 kind: meson
 
+(@):
+- include/_private/meson-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-meson.bst
-- components/bison.bst
-- components/flex.bst
-- components/_private/glib-stage1.bst
-- components/gtk-doc.bst
+  (>):
+  - components/_private/glib-stage1.bst
+  - components/bison.bst
+  - components/flex.bst
+  - components/gtk-doc.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

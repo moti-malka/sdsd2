@@ -1,17 +1,18 @@
 kind: meson
 
 (@):
+- include/_private/meson-recc.yml
 - elements/include/git.yml
 
 build-depends:
-- public-stacks/buildsystem-meson.bst
-- components/asciidoc.bst
-- components/docbook-xsl.bst
-- components/grep.bst
-- components/libxslt.bst
-- components/sed.bst
-- components/tar.bst
-- components/xmlto.bst
+  (>):
+  - components/asciidoc.bst
+  - components/docbook-xsl.bst
+  - components/grep.bst
+  - components/libxslt.bst
+  - components/sed.bst
+  - components/tar.bst
+  - components/xmlto.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

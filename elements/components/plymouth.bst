@@ -1,11 +1,14 @@
 kind: meson
 
+(@):
+- include/_private/meson-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-meson.bst
-- components/docbook-xsl.bst
-- components/libxslt.bst
-- components/docbook-xml.bst
-- components/systemd.bst
+  (>):
+  - components/docbook-xml.bst
+  - components/docbook-xsl.bst
+  - components/libxslt.bst
+  - components/systemd.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

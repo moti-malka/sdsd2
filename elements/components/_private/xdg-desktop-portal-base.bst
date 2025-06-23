@@ -1,17 +1,20 @@
 kind: meson
 
+(@):
+- include/_private/meson-recc.yml
+
 depends:
 - public-stacks/runtime-minimal.bst
 
 build-depends:
-- public-stacks/buildsystem-meson.bst
-- components/flatpak-minimal.bst
-- components/fontconfig.bst
-- components/fuse3.bst
-- components/geoclue-libs.bst
-- components/glib.bst
-- components/pipewire.bst
-- components/libgudev.bst
+  (>):
+  - components/flatpak-minimal.bst
+  - components/fontconfig.bst
+  - components/fuse3.bst
+  - components/geoclue-libs.bst
+  - components/glib.bst
+  - components/libgudev.bst
+  - components/pipewire.bst
 
 variables:
   meson-local: >-

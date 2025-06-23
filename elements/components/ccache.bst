@@ -1,12 +1,15 @@
 kind: cmake
 
+(@):
+- include/_private/cmake-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-cmake.bst
-- components/asciidoc.bst
-- components/asciidoctor.bst
-- components/doctest.bst
-- components/git-minimal.bst
-- components/perl.bst
+  (>):
+  - components/asciidoc.bst
+  - components/asciidoctor.bst
+  - components/doctest.bst
+  - components/git-minimal.bst
+  - components/perl.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

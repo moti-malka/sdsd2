@@ -1,8 +1,11 @@
 kind: meson
 
+(@):
+- include/_private/meson-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-meson.bst
-- components/vim.bst # provides xxd
+  (>):
+  - components/vim.bst
 
 depends:
 - components/systemd.bst

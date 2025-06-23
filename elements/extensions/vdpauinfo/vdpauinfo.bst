@@ -2,9 +2,7 @@ kind: autotools
 
 (@):
 - elements/extensions/include/app.yml
-
-build-depends:
-- public-stacks/buildsystem-autotools.bst
+- include/_private/autotools-recc.yml
 
 depends:
 - components/libvdpau.bst

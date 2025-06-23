@@ -2,9 +2,7 @@ kind: autotools
 
 (@):
 - elements/bootstrap/include/elfutils-source.yml
-
-build-depends:
-- public-stacks/buildsystem-autotools.bst
+- include/_private/autotools-recc.yml
 
 depends:
 - public-stacks/runtime-minimal.bst

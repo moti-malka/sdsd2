@@ -1,9 +1,12 @@
 kind: meson
 
+(@):
+- include/_private/meson-recc.yml
+
 build-depends:
-- components/doxygen.bst
-- components/python3.bst
-- public-stacks/buildsystem-meson.bst
+  (>):
+  - components/doxygen.bst
+  - components/python3.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

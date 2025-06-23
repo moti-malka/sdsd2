@@ -2,10 +2,11 @@ kind: cmake
 
 (@):
 - elements/include/buildbox.yml
+- include/_private/cmake-recc.yml
 
 build-depends:
-- public-stacks/buildsystem-cmake.bst
-- components/git-minimal.bst
+  (>):
+  - components/git-minimal.bst
 
 depends:
 - components/bubblewrap.bst

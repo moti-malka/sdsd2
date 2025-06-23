@@ -1,5 +1,8 @@
 kind: meson
 
+#(@):
+#- include/_private/meson-recc.yml
+
 build-depends:
 - public-stacks/buildsystem-meson.bst
 - public-stacks/buildsystem-autotools.bst

@@ -1,9 +1,12 @@
 kind: autotools
 description: X.org lib Xt
 
+(@):
+- include/_private/autotools-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-autotools.bst
-- components/xorg-util-macros.bst
+  (>):
+  - components/xorg-util-macros.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

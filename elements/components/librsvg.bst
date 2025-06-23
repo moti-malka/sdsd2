@@ -1,5 +1,8 @@
 kind: meson
 
+(@):
+- include/_private/meson-recc.yml
+
 depends:
 - public-stacks/runtime-minimal.bst
 - components/gdk-pixbuf.bst
@@ -8,14 +11,14 @@ depends:
 - components/dav1d.bst
 
 build-depends:
-- public-stacks/buildsystem-meson.bst
-- components/rust.bst
-- components/vala.bst
-- components/gtk-doc.bst
-- components/gobject-introspection.bst
-- components/python3-docutils.bst
-- components/python3-gi-docgen.bst
-- components/cargo-c.bst
+  (>):
+  - components/cargo-c.bst
+  - components/gobject-introspection.bst
+  - components/gtk-doc.bst
+  - components/python3-docutils.bst
+  - components/python3-gi-docgen.bst
+  - components/rust.bst
+  - components/vala.bst
 
 variables:
   local_flags: -std=gnu17

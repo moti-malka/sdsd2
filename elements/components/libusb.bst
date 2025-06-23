@@ -1,8 +1,11 @@
 kind: autotools
 
+(@):
+- include/_private/autotools-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-autotools.bst
-- components/systemd.bst
+  (>):
+  - components/systemd.bst
 
 depends:
 - components/systemd-libs.bst

@@ -1,10 +1,13 @@
 kind: cmake
 
+(@):
+- include/_private/cmake-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-cmake.bst
-- components/libibus.bst
-- components/pipewire.bst
-- components/wayland-protocols.bst
+  (>):
+  - components/libibus.bst
+  - components/pipewire.bst
+  - components/wayland-protocols.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

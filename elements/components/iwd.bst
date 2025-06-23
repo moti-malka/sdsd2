@@ -1,10 +1,13 @@
 kind: autotools
 
+(@):
+- include/_private/autotools-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-autotools.bst
-- components/python3-docutils.bst
-- components/dbus.bst
-- components/systemd.bst
+  (>):
+  - components/dbus.bst
+  - components/python3-docutils.bst
+  - components/systemd.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

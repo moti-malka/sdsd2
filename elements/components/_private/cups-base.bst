@@ -1,11 +1,14 @@
 kind: autotools
 
+(@):
+- include/_private/autotools-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-autotools.bst
-- components/gzip.bst
-- components/openssl.bst
-- components/systemd.bst
-- components/avahi-libs.bst
+  (>):
+  - components/avahi-libs.bst
+  - components/gzip.bst
+  - components/openssl.bst
+  - components/systemd.bst
 
 variables:
   license-files-extra: NOTICE

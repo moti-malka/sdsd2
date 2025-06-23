@@ -1,9 +1,12 @@
 kind: autotools
 
+(@):
+- include/_private/autotools-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-autotools.bst
-- components/git-minimal.bst
-- components/perl.bst
+  (>):
+  - components/git-minimal.bst
+  - components/perl.bst
 
 depends:
 - components/linux-pam-base.bst

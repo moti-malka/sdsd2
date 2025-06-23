@@ -2,14 +2,15 @@ kind: meson
 
 (@):
 - elements/include/gstreamer-source.yml
+- include/_private/meson-recc.yml
 
 build-depends:
-- public-stacks/buildsystem-meson.bst
-- components/bison.bst
-- components/flex.bst
-- components/gobject-introspection.bst
-- components/hotdoc.bst
-- components/rust.bst
+  (>):
+  - components/bison.bst
+  - components/flex.bst
+  - components/gobject-introspection.bst
+  - components/hotdoc.bst
+  - components/rust.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

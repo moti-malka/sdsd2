@@ -1,5 +1,10 @@
 kind: meson
 
+# Broken with RECC
+# FIXME: open an issue
+#(@):
+#- include/_private/meson-recc.yml
+
 build-depends:
 - public-stacks/buildsystem-meson.bst
 - bootstrap/grep.bst

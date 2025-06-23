@@ -1,10 +1,12 @@
 kind: meson
 description: X.Org combined protocol headers
 
+(@):
+- include/_private/meson-recc.yml
 
 build-depends:
-- public-stacks/buildsystem-meson.bst
-- components/xorg-util-macros.bst
+  (>):
+  - components/xorg-util-macros.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

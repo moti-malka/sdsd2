@@ -6,48 +6,48 @@ kind: meson
 
 (@):
 - elements/include/systemd.yml
+- include/_private/meson-recc.yml
 
 build-depends:
-- public-stacks/runtime-minimal.bst
-- public-stacks/buildsystem-meson.bst
-- bootstrap/sed.bst
-- bootstrap/gawk.bst
-- bootstrap/grep.bst
-- bootstrap/diffutils.bst
-- components/audit.bst
-- components/gperf.bst
-- components/m4.bst
-- components/libapparmor.bst
-- components/libcap.bst
-- components/libgcrypt.bst
-- components/libgpg-error.bst
-- components/libseccomp.bst
-- components/lz4.bst
-- components/zstd.bst
-- components/util-linux-full.bst
-- components/libarchive.bst
-- components/linux-pam.bst
-- components/kmod.bst
-- components/pyelftools.bst
-- components/libxslt.bst
-- components/docbook-xsl.bst
-- components/_private/cryptsetup-lvm2-stage1.bst
-- components/p11-kit.bst
-- components/libfido2.bst
-- components/libidn2.bst
-- components/openssl.bst
-- components/python3-pefile.bst
-- components/python3-jinja2.bst
-- components/apparmor.bst
-- components/tpm2-tss.bst
-- components/curl.bst
-- components/libqrencode.bst
-- components/iptables.bst
-- components/libxkbcommon.bst
-- components/libmicrohttpd.bst
-- components/bpf-maybe.bst
-- components/libbpf.bst
-- components/llvm.bst
+  (>):
+  - bootstrap/sed.bst
+  - bootstrap/gawk.bst
+  - bootstrap/grep.bst
+  - bootstrap/diffutils.bst
+  - components/audit.bst
+  - components/gperf.bst
+  - components/m4.bst
+  - components/libapparmor.bst
+  - components/libcap.bst
+  - components/libgcrypt.bst
+  - components/libgpg-error.bst
+  - components/libseccomp.bst
+  - components/lz4.bst
+  - components/zstd.bst
+  - components/util-linux-full.bst
+  - components/libarchive.bst
+  - components/linux-pam.bst
+  - components/kmod.bst
+  - components/pyelftools.bst
+  - components/libxslt.bst
+  - components/docbook-xsl.bst
+  - components/_private/cryptsetup-lvm2-stage1.bst
+  - components/p11-kit.bst
+  - components/libfido2.bst
+  - components/libidn2.bst
+  - components/openssl.bst
+  - components/python3-pefile.bst
+  - components/python3-jinja2.bst
+  - components/apparmor.bst
+  - components/tpm2-tss.bst
+  - components/curl.bst
+  - components/libqrencode.bst
+  - components/iptables.bst
+  - components/libxkbcommon.bst
+  - components/libmicrohttpd.bst
+  - components/bpf-maybe.bst
+  - components/libbpf.bst
+  - components/llvm.bst
 
 config:
   install-commands:

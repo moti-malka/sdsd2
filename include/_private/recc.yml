@@ -1,0 +1,9 @@
+environment:
+  RECC_DEPS_GLOBAL_PATHS: true
+  RECC_LINK: true
+  RECC_NO_PATH_REWRITE: true
+  RECC_SERVER: unix:/tmp/casd.sock
+
+sandbox:
+  remote-apis-socket:
+    path: /tmp/casd.sock

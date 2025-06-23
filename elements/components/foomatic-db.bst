@@ -1,7 +1,7 @@
 kind: autotools
 
-build-depends:
-- public-stacks/buildsystem-autotools.bst
+(@):
+- include/_private/autotools-recc.yml
 
 depends:
 - components/cups-daemon-only.bst

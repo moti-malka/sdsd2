@@ -1,18 +1,20 @@
 kind: meson
 
-build-depends:
-- public-stacks/buildsystem-meson.bst
-- components/gtk-doc.bst
-- components/gobject-introspection.bst
-- components/systemd.bst
-- components/vala.bst
-- components/avahi.bst
+(@):
+- include/_private/meson-recc.yml
 
-- components/json-glib.bst
-- components/glib.bst
-- components/libsoup.bst
-- components/avahi-gobject.bst
-- components/avahi-libs.bst
+build-depends:
+  (>):
+  - components/gtk-doc.bst
+  - components/gobject-introspection.bst
+  - components/systemd.bst
+  - components/vala.bst
+  - components/avahi.bst
+
+  - components/json-glib.bst
+  - components/glib.bst
+  - components/libsoup.bst
+  - components/avahi-gobject.bst
 
 variables:
   # FIXME: Need modem-manager

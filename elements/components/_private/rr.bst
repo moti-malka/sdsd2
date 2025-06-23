@@ -1,9 +1,12 @@
 kind: cmake
 description: Tool to record execution of a program and later replay it in a debugger.
 
+(@):
+- include/_private/cmake-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-cmake.bst
-- components/capnproto.bst
+  (>):
+  - components/capnproto.bst
 
 depends:
 - public-stacks/runtime-minimal.bst
@@ -19,10 +22,10 @@ variables:
 config:
   install-commands:
     (>):
-      - |
-        mkdir -p %{install-root}%{indep-libdir}/rr
-        mv %{install-root}%{libdir}/rr/librr*so %{install-root}%{indep-libdir}/rr/
-        rmdir -v %{install-root}%{libdir}/rr %{install-root}%{libdir}
+    - |
+      mkdir -p %{install-root}%{indep-libdir}/rr
+      mv %{install-root}%{libdir}/rr/librr*so %{install-root}%{indep-libdir}/rr/
+      rmdir -v %{install-root}%{libdir}/rr %{install-root}%{libdir}
 
 sources:
 - kind: git_repo

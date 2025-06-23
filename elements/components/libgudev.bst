@@ -1,11 +1,14 @@
 kind: meson
 
+(@):
+- include/_private/meson-recc.yml
+
 build-depends:
-- public-stacks/runtime-minimal.bst
-- components/gobject-introspection.bst
-- components/gtk-doc.bst
-- components/vala.bst
-- public-stacks/buildsystem-meson.bst
+  (>):
+  - components/gobject-introspection.bst
+  - components/gtk-doc.bst
+  - components/vala.bst
+  - public-stacks/runtime-minimal.bst
 
 depends:
 - components/glib.bst

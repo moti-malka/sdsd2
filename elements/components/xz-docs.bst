@@ -2,11 +2,12 @@ kind: autotools
 
 (@):
 - elements/include/xz-source.yml
+- include/_private/autotools-recc.yml
 
 build-depends:
-- public-stacks/buildsystem-autotools.bst
-- components/po4a.bst
-- components/doxygen.bst
+  (>):
+  - components/doxygen.bst
+  - components/po4a.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

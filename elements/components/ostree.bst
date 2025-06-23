@@ -2,13 +2,14 @@ kind: autotools
 
 (@):
 - elements/include/ostree-source.yml
+- include/_private/autotools-recc.yml
 
 build-depends:
-- public-stacks/buildsystem-autotools.bst
-- components/git-minimal.bst
-- components/gobject-introspection.bst
-- components/bison.bst
-- components/systemd.bst
+  (>):
+  - components/bison.bst
+  - components/git-minimal.bst
+  - components/gobject-introspection.bst
+  - components/systemd.bst
 
 depends:
 - components/composefs.bst

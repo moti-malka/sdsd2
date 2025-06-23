@@ -1,10 +1,13 @@
 kind: cmake
 
+(@):
+- include/_private/cmake-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-cmake.bst
-- components/nasm.bst
-- components/git-minimal.bst
-- components/perl.bst
+  (>):
+  - components/git-minimal.bst
+  - components/nasm.bst
+  - components/perl.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

@@ -3,9 +3,7 @@ description: Glib
 
 (@):
 - elements/include/glib-source.yml
-
-build-depends:
-- public-stacks/buildsystem-meson.bst
+- include/_private/meson-recc.yml
 
 depends:
 - public-stacks/runtime-minimal.bst

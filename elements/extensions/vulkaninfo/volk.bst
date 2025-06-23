@@ -3,10 +3,11 @@ kind: cmake
 (@):
 - elements/extensions/include/app.yml
 - elements/include/vulkan-stack.yml
+- include/_private/cmake-recc.yml
 
 build-depends:
-- public-stacks/buildsystem-cmake.bst
-- components/vulkan-headers.bst
+  (>):
+  - components/vulkan-headers.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

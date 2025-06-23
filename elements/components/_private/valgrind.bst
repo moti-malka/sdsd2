@@ -1,9 +1,12 @@
 kind: autotools
 description: Tool to help find memory-management problems in programs
 
+(@):
+- include/_private/autotools-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-autotools.bst
-- components/perl.bst
+  (>):
+  - components/perl.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

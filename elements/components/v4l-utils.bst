@@ -1,14 +1,17 @@
 kind: meson
 
+(@):
+- include/_private/meson-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-meson.bst
-- bootstrap/grep.bst
-- bootstrap/sed.bst
-- components/doxygen.bst
-- components/git-minimal.bst
-- components/llvm.bst  # bpf support
-- components/perl.bst
-- components/systemd.bst     # To properly place udev rules
+  (>):
+  - bootstrap/grep.bst
+  - bootstrap/sed.bst
+  - components/doxygen.bst
+  - components/git-minimal.bst
+  - components/llvm.bst
+  - components/perl.bst
+  - components/systemd.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

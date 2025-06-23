@@ -1,9 +1,12 @@
 kind: meson
 description: libdrm
 
+(@):
+- include/_private/meson-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-meson.bst
-- components/python3-docutils.bst
+  (>):
+  - components/python3-docutils.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

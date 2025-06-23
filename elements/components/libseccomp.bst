@@ -1,8 +1,11 @@
 kind: autotools
 
+(@):
+- include/_private/autotools-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-autotools.bst
-- components/gperf.bst
+  (>):
+  - components/gperf.bst
 
 runtime-depends:
 - public-stacks/runtime-minimal.bst

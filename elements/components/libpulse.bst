@@ -1,9 +1,12 @@
 kind: meson
 
+(@):
+- include/_private/meson-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-meson.bst
-- components/m4.bst
-- components/perl-xml-parser.bst
+  (>):
+  - components/m4.bst
+  - components/perl-xml-parser.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

@@ -1,10 +1,13 @@
 kind: autotools
 
+(@):
+- include/_private/autotools-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-autotools.bst
-- components/git-minimal.bst
-- components/_private/gnu-efi.bst
-- components/help2man.bst
+  (>):
+  - components/_private/gnu-efi.bst
+  - components/git-minimal.bst
+  - components/help2man.bst
 
 depends:
 - components/openssl.bst

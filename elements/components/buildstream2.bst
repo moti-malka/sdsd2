@@ -1,10 +1,13 @@
 kind: pyproject
 
+(@):
+- include/_private/python-setuptools-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-python-setuptools.bst
-- components/cython.bst
-- components/git-minimal.bst
-- components/python3-packaging.bst
+  (>):
+  - components/cython.bst
+  - components/git-minimal.bst
+  - components/python3-packaging.bst
 
 depends:
 - components/python3.bst

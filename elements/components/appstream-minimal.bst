@@ -2,13 +2,14 @@ kind: meson
 
 (@):
 - elements/include/appstream-source.yml
+- include/_private/meson-recc.yml
 
 build-depends:
-- public-stacks/buildsystem-meson.bst
-- bootstrap/sed.bst
-- components/gperf.bst
-- components/itstool.bst
-- components/docbook-xsl.bst
+  (>):
+  - bootstrap/sed.bst
+  - components/docbook-xsl.bst
+  - components/gperf.bst
+  - components/itstool.bst
 
 depends:
 - components/cairo.bst

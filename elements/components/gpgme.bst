@@ -1,10 +1,13 @@
 kind: autotools
 
+(@):
+- include/_private/autotools-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-autotools.bst
-- components/gnupg.bst
-- components/git-minimal.bst
-- components/texinfo.bst
+  (>):
+  - components/git-minimal.bst
+  - components/gnupg.bst
+  - components/texinfo.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

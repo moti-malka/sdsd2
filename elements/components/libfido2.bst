@@ -1,8 +1,11 @@
 kind: cmake
 
+(@):
+- include/_private/cmake-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-cmake.bst
-- components/_private/systemd-stage1.bst # Depends on udev
+  (>):
+  - components/_private/systemd-stage1.bst # Depends on udev
 
 depends:
 - components/libcbor.bst

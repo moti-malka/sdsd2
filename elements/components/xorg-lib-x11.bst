@@ -1,10 +1,13 @@
 kind: autotools
 description: X.org lib x11
 
+(@):
+- include/_private/autotools-recc.yml
+
 build-depends:
-- components/perl.bst
-- public-stacks/buildsystem-autotools.bst
-- components/xorg-util-macros.bst
+  (>):
+  - components/perl.bst
+  - components/xorg-util-macros.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

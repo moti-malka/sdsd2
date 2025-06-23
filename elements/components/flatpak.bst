@@ -2,17 +2,18 @@ kind: meson
 
 (@):
 - elements/include/flatpak.yml
+- include/_private/meson-recc.yml
 
 build-depends:
-- public-stacks/buildsystem-meson.bst
-- components/bison.bst
-- components/docbook-xsl.bst
-- components/gettext.bst
-- components/gobject-introspection.bst
-- components/libxslt.bst
-- components/python3-pyparsing.bst
-- components/wayland-protocols.bst
-- components/xmlto.bst
+  (>):
+  - components/bison.bst
+  - components/docbook-xsl.bst
+  - components/gettext.bst
+  - components/gobject-introspection.bst
+  - components/libxslt.bst
+  - components/python3-pyparsing.bst
+  - components/wayland-protocols.bst
+  - components/xmlto.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

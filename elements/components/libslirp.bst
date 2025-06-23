@@ -1,9 +1,12 @@
 kind: meson
 
+(@):
+- include/_private/meson-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-meson.bst
-- bootstrap/sed.bst
-- components/git-minimal.bst
+  (>):
+  - bootstrap/sed.bst
+  - components/git-minimal.bst
 
 depends:
 - components/glib.bst

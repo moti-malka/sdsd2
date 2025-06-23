@@ -1,9 +1,12 @@
 kind: autotools
 
+(@):
+- include/_private/autotools-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-autotools.bst
-- components/ghostscript.bst
-- components/mutool.bst
+  (>):
+  - components/ghostscript.bst
+  - components/mutool.bst
 
 depends:
 - components/libcupsfilters.bst

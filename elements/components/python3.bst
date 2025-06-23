@@ -3,17 +3,17 @@ description: Python 3
 
 (@):
 - elements/include/python3.yml
+- include/_private/autotools-recc.yml
 
 build-depends:
-- public-stacks/buildsystem-autotools.bst
-- components/bluez-headers.bst
-# depends: add these to filters
-- public-stacks/runtime-minimal.bst
-- components/expat.bst
-- components/libffi.bst
-- components/gdbm.bst
-- components/openssl.bst
-- components/sqlite.bst
+  (>):
+  - components/bluez-headers.bst
+  - components/expat.bst
+  - components/gdbm.bst
+  - components/libffi.bst
+  - components/openssl.bst
+  - components/sqlite.bst
+  - public-stacks/runtime-minimal.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

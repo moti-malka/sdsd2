@@ -1,9 +1,12 @@
 kind: meson
 
+(@):
+- include/_private/meson-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-meson.bst
-- components/perl.bst
-- components/systemd.bst
+  (>):
+  - components/perl.bst
+  - components/systemd.bst
 
 depends:
 - components/open-isns.bst

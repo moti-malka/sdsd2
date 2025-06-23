@@ -1,7 +1,7 @@
 kind: cmake
 
-build-depends:
-- public-stacks/buildsystem-cmake.bst
+(@):
+- include/_private/cmake-recc.yml
 
 depends:
 - components/freetype.bst

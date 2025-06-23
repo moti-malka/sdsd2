@@ -1,15 +1,18 @@
 kind: autotools
 
-build-depends:
-- public-stacks/buildsystem-autotools.bst
-- components/dbus.bst
-- components/glib.bst
-- components/systemd.bst
+(@):
+- include/_private/autotools-recc.yml
 
-- components/libdaemon.bst
-- components/pygobject.bst
-- components/python3-dbus.bst
-- components/xmltoman.bst
+build-depends:
+  (>):
+  - components/dbus.bst
+  - components/glib.bst
+  - components/systemd.bst
+
+  - components/libdaemon.bst
+  - components/pygobject.bst
+  - components/python3-dbus.bst
+  - components/xmltoman.bst
 
 variables:
   conf-local: >-

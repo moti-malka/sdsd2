@@ -1,12 +1,15 @@
 kind: pyproject
 
+(@):
+- include/_private/python-setuptools-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-python-setuptools.bst
-- components/pkg-config.bst
-- components/python3-pkgconfig.bst
-- components/python3-pycparser.bst
-- components/python3-setuptools-scm.bst
-- components/tpm2-tss.bst
+  (>):
+  - components/pkg-config.bst
+  - components/python3-pkgconfig.bst
+  - components/python3-pycparser.bst
+  - components/python3-setuptools-scm.bst
+  - components/tpm2-tss.bst
 
 depends:
 - components/python3.bst

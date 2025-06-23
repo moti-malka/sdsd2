@@ -1,14 +1,17 @@
 kind: autotools
 
+(@):
+- include/_private/autotools-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-autotools.bst
-- components/asciidoc.bst
-- components/docbook-xsl.bst
-- components/libxslt.bst
-- components/python3-setuptools.bst
-- components/python3-sphinx.bst
-- components/python3-sphinx-rtd-theme.bst
-- components/xmlto.bst
+  (>):
+  - components/asciidoc.bst
+  - components/docbook-xsl.bst
+  - components/libxslt.bst
+  - components/python3-setuptools.bst
+  - components/python3-sphinx-rtd-theme.bst
+  - components/python3-sphinx.bst
+  - components/xmlto.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

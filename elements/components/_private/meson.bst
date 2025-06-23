@@ -20,3 +20,5 @@ sources:
   exclude:
   - '*rc*'
   ref: 1.9.1-0-g751b09390996163348612f0b106114256305ee40
+- kind: patch
+  path: patches/meson/recc.patch

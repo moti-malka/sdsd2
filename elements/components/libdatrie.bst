@@ -1,9 +1,12 @@
 kind: autotools
 
+(@):
+- include/_private/autotools-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-autotools.bst
-- components/git-minimal.bst
-- components/doxygen.bst
+  (>):
+  - components/doxygen.bst
+  - components/git-minimal.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

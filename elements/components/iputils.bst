@@ -1,11 +1,14 @@
 kind: meson
 
+(@):
+- include/_private/meson-recc.yml
+
 depends:
 - components/libcap.bst
 
 build-depends:
-- public-stacks/buildsystem-meson.bst
-- components/systemd.bst
+  (>):
+  - components/systemd.bst
 
 sources:
 - kind: git_repo

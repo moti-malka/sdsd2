@@ -2,10 +2,11 @@ kind: meson
 
 (@):
 - elements/extensions/include/app.yml
+- include/_private/meson-recc.yml
 
 build-depends:
-- public-stacks/buildsystem-meson.bst
-- components/mesa-headers.bst
+  (>):
+  - components/mesa-headers.bst
 
 depends:
 - components/xorg-lib-xi.bst

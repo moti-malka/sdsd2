@@ -1,10 +1,13 @@
 kind: autotools
 
+(@):
+- include/_private/autotools-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-autotools.bst
-- components/xorg-util-macros.bst
-- components/flex.bst
-- components/bison.bst
+  (>):
+  - components/bison.bst
+  - components/flex.bst
+  - components/xorg-util-macros.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

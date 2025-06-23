@@ -1,9 +1,11 @@
 kind: cmake
 
+(@):
+- include/_private/cmake-recc.yml
 
 build-depends:
-- public-stacks/buildsystem-cmake.bst
-- components/spirv-headers.bst
+  (>):
+  - components/spirv-headers.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

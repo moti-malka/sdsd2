@@ -1,11 +1,14 @@
 kind: meson
 
+(@):
+- include/_private/meson-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-meson.bst
-- components/cmake.bst
-- components/gobject-introspection.bst
-- components/python3.bst
-- components/python3-gi-docgen.bst
+  (>):
+  - components/cmake.bst
+  - components/gobject-introspection.bst
+  - components/python3-gi-docgen.bst
+  - components/python3.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

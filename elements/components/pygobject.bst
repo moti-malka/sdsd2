@@ -1,9 +1,12 @@
 kind: meson
 
+(@):
+- include/_private/meson-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-meson.bst
-- components/grep.bst
-- components/patch.bst
+  (>):
+  - components/grep.bst
+  - components/patch.bst
 
 depends:
 - components/python3.bst

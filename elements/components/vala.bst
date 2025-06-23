@@ -1,12 +1,15 @@
 kind: autotools
 
+(@):
+- include/_private/autotools-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-autotools.bst
-- components/bison.bst
-- components/flex.bst
-- components/git-minimal.bst
-- components/gobject-introspection.bst
-- components/_private/vala-bootstrap.bst
+  (>):
+  - components/bison.bst
+  - components/flex.bst
+  - components/git-minimal.bst
+  - components/gobject-introspection.bst
+  - components/_private/vala-bootstrap.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

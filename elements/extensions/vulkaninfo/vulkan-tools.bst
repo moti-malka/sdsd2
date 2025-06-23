@@ -3,14 +3,15 @@ kind: cmake
 (@):
 - elements/extensions/include/app.yml
 - elements/include/vulkan-stack.yml
+- include/_private/cmake-recc.yml
 
 build-depends:
-- public-stacks/buildsystem-cmake.bst
-- extensions/vulkaninfo/volk.bst
-- components/glslang.bst
-- components/python3.bst
-- components/vulkan-headers.bst
-- components/wayland-protocols.bst
+  (>):
+  - components/glslang.bst
+  - components/python3.bst
+  - components/vulkan-headers.bst
+  - components/wayland-protocols.bst
+  - extensions/vulkaninfo/volk.bst
 
 depends:
 - public-stacks/runtime-minimal.bst

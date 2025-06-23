@@ -1,10 +1,13 @@
 kind: autotools
 
+(@):
+- include/_private/autotools-recc.yml
+
 build-depends:
-- public-stacks/buildsystem-autotools.bst
-- components/docbook-xsl.bst
-- components/gobject-introspection.bst
-- components/gtk-doc.bst
+  (>):
+  - components/docbook-xsl.bst
+  - components/gobject-introspection.bst
+  - components/gtk-doc.bst
 
 depends:
 - components/libatasmart.bst
