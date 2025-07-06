@@ -2,15 +2,19 @@ kind: cmake
 
 (@):
 - elements/include/llvm.yml
+- include/_private/recc.yml
 
 build-depends:
 - components/_private/cmake-stage1.bst
-- components/gcc.bst
 - components/gettext.bst
 - components/ninja.bst
 - components/pkg-config.bst
 - components/python3-minimal.bst
+- components/recc.bst
 - components/stripper.bst
+- filename: components/gcc.bst
+  config:
+    digest-environment: RECC_REMOTE_PLATFORM_chrootRootDigest
 
 depends:
 - public-stacks/runtime-minimal.bst
@@ -66,6 +70,10 @@ variables:
     -DLLVM_DEFAULT_TARGET_TRIPLE=%{build-triplet}
     -DLLVM_TARGETS_TO_BUILD="%{targets}"
     -DCMAKE_SKIP_RPATH:BOOL=ON
+    -DCMAKE_C_COMPILER_LAUNCHER=recc
+    -DCMAKE_C_LINKER_LAUNCHER=recc
+    -DCMAKE_CXX_COMPILER_LAUNCHER=recc
+    -DCMAKE_CXX_LINKER_LAUNCHER=recc
 
 config:
   install-commands:
