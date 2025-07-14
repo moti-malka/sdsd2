@@ -38,4 +38,4 @@ sources:
   track: v*
   exclude:
   - '*-rc*'
-  ref: v1.4.0-0-g845d5476a866141ba35ac133f856fa62f0b7445f
+  ref: v1.6.0-0-g4fa21912338357f89e4fd51cf2368325b59e9bd9
