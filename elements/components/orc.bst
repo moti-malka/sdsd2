@@ -4,7 +4,7 @@ depends:
 - filename: bootstrap-import.bst
 - filename: public-stacks/buildsystem-meson.bst
   type: build
-- filename: components/gtk-doc.bst
+- filename: components/hotdoc.bst
   type: build
 
 variables:
