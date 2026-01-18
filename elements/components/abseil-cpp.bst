@@ -22,4 +22,4 @@ sources:
 - kind: git_repo
   url: github:abseil/abseil-cpp.git
   track: '[0-9]*.[0-9]'
-  ref: 20250512.1-0-g76bb24329e8bf5f39704eb10d21b9a80befa7c81
+  ref: 20260107.0-0-gd407ef122a08203648451e0fec77b3f868b71112
