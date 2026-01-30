@@ -15,10 +15,10 @@ variables:
     %{asm}
   asm: --enable-asm
   (?):
-    - target_arch == "riscv64":
+  - target_arch == "riscv64":
         # Enabling asm uses vector instructions which might not always work,
         # causing SIGILL
-        asm: --disable-asm
+      asm: --disable-asm
 
 public:
   bst:
@@ -32,4 +32,4 @@ sources:
 - kind: git_repo
   url: github:gpg/libgcrypt.git
   track: libgcrypt-*
-  ref: libgcrypt-1.11.2-0-g737cc63600146f196738a6768679eb016cf866e9
+  ref: libgcrypt-1.12.0-0-gefd5e1e7b4e7861b53eafdbf197fd6d4ff6f45e1
